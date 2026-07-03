@@ -48,7 +48,7 @@
     background: linear-gradient(to right, var(--red), transparent);
   }
   .hero-eyebrow {
-    font-size: 11px;
+    font-size: 1.05rem;
     letter-spacing: 0.2em;
     text-transform: uppercase;
     color: var(--red);
@@ -184,13 +184,6 @@
     opacity: 0;
     pointer-events: none;
   }
-  .law-label {
-    font-size: 11px;
-    letter-spacing: 0.2em;
-    text-transform: uppercase;
-    color: var(--red);
-    margin-bottom: 0.75rem;
-  }
   .law-name {
     font-family: var(--font-display);
     font-size: clamp(2rem, 4vw, 3.5rem);
@@ -253,27 +246,6 @@
   /* second video hidden until first ends */
   .video-block.secondary { display: none; }
   .video-block.secondary.visible { display: block; }
-
-  /* divider */
-  .law-divider {
-    display: flex;
-    align-items: center;
-    gap: 1.5rem;
-    padding: 3rem 8vw;
-    border-bottom: 1px solid var(--gray);
-  }
-  .law-divider-num {
-    font-family: var(--font-display);
-    font-size: 4rem;
-    color: var(--gray-mid);
-    line-height: 1;
-    min-width: 60px;
-  }
-  .law-divider-line {
-    flex: 1;
-    height: 1px;
-    background: linear-gradient(to right, var(--red), transparent);
-  }
 
   /* footer */
   footer {
@@ -432,14 +404,14 @@
 <nav class="toc" id="toc">
   <p class="toc-title">Contents</p>
   <ol>
-    <li><a href="#sb9"><span class="toc-num">01</span>SB 9, Urban Lot Splits</a></li>
-    <li><a href="#adu"><span class="toc-num">02</span>ADU Law, Single-Family</a></li>
-    <li><a href="#shra-sf"><span class="toc-num">03</span>SHRA, Single-Family</a></li>
-    <li><a href="#sb4"><span class="toc-num">04</span>SB 4</a></li>
-    <li><a href="#adu-mf"><span class="toc-num">05</span>ADU Law, Multi-Family</a></li>
-    <li><a href="#dbl"><span class="toc-num">06</span>Density Bonus Law</a></li>
-    <li><a href="#adaptive"><span class="toc-num">07</span>Adaptive Reuse</a></li>
-    <li><a href="#sb35"><span class="toc-num">08</span>SB 35</a></li>
+    <li><a href="#sb9">SB 9, Urban Lot Splits</a></li>
+    <li><a href="#adu">ADU Law, Single-Family</a></li>
+    <li><a href="#shra-sf">SHRA, Single-Family</a></li>
+    <li><a href="#sb4">SB 4</a></li>
+    <li><a href="#adu-mf">ADU Law, Multi-Family</a></li>
+    <li><a href="#dbl">Density Bonus Law</a></li>
+    <li><a href="#adaptive">Adaptive Reuse</a></li>
+    <li><a href="#sb35">SB 35</a></li>
   </ol>
 </nav>
 
@@ -447,13 +419,6 @@
 <section class="intro-section" id="intro">
   <p>California state housing laws are a set of statutes that override local zoning to allow more housing than a city or county's own rules would otherwise permit. Under these laws, property owners can often build significantly more units on a parcel than local zoning allows — and because the laws require ministerial approval, cities must approve qualifying projects without discretionary review or community hearings. Many of these pathways also come with reduced or eliminated parking requirements, making denser infill development more financially viable. Each section below covers one law: the text box overlaid on the video summarizes its key rules, and the diagrams show before-and-after examples for a typical lot in the relevant zone. Scroll through to explore what each law makes possible.</p>
 </section>
-
-
-<!-- ── 01 SB 9 ── -->
-<div class="law-divider">
-  <span class="law-divider-num">01</span>
-  <div class="law-divider-line"></div>
-</div>
 
 <section class="law-section" id="sb9">
   <div class="section-heading">
@@ -475,7 +440,6 @@
   </div>
   <div class="video-block" data-law="sb9">
     <div class="video-overlay" id="overlay-sb9">
-      <p class="law-label">State Law</p>
       <h2 class="law-name">SB 9</h2>
       <div class="law-summary">
         Requires ministerial approval of single-family homes and duplexes and/or urban lot splits on single-family zoned parcels. Allows up to four residences per R-1 lot (i.e., two duplexes on two lots). SB 450 (2024) removed additional barriers, but there's more to do.
@@ -490,13 +454,6 @@
     </div>
   </div>
 </section>
-
-
-<!-- ── 02 ADU SINGLE-FAMILY ── -->
-<div class="law-divider">
-  <span class="law-divider-num">02</span>
-  <div class="law-divider-line"></div>
-</div>
 
 <section class="law-section" id="adu">
   <div class="section-heading">
@@ -518,7 +475,6 @@
   </div>
   <div class="video-block" data-law="adu">
     <div class="video-overlay" id="overlay-adu">
-      <p class="law-label">State Law</p>
       <h2 class="law-name">ADU Law</h2>
       <div class="law-summary">
         Local agencies must adopt an ADU ordinance meeting certain criteria and approve ADUs meeting certain state standards:
@@ -537,13 +493,6 @@
     </div>
   </div>
 </section>
-
-
-<!-- ── 03 SB 1123 / SHRA SINGLE-FAMILY ── -->
-<div class="law-divider">
-  <span class="law-divider-num">03</span>
-  <div class="law-divider-line"></div>
-</div>
 
 <section class="law-section" id="shra-sf">
   <div class="section-heading">
@@ -565,7 +514,6 @@
   </div>
   <div class="video-block" data-law="shra-sf">
     <div class="video-overlay" id="overlay-shra-sf">
-      <p class="law-label">State Law</p>
       <h2 class="law-name">SB 1123<br><em style="font-size:0.65em;font-style:normal;color:var(--caption)">Starter Home Revitalization Act — Single-Family</em></h2>
       <div class="law-summary">
         Local agencies must ministerially approve residential subdivisions of up to 10 parcels on vacant single-family zoned parcels up to 1.5 acres meeting certain criteria.
@@ -586,20 +534,12 @@
   </div>
 </section>
 
-
-<!-- ── 04 SB 4 ── -->
-<div class="law-divider">
-  <span class="law-divider-num">04</span>
-  <div class="law-divider-line"></div>
-</div>
-
 <section class="law-section" id="sb4">
   <div class="section-heading">
     <h2>SB 4</h2>
   </div>
   <div class="video-block" data-law="sb4">
     <div class="video-overlay" id="overlay-sb4">
-      <p class="law-label">State Law</p>
       <h2 class="law-name">SB 4<br><em style="font-size:0.65em;font-style:normal;color:var(--caption)">Faith Lands Act</em></h2>
       <div class="law-summary">
         Requires ministerial approval of residential projects meeting certain infill criteria on land owned by either an independent higher education or religious institution.
@@ -618,13 +558,6 @@
     </div>
   </div>
 </section>
-
-
-<!-- ── 05 ADU LAW MULTI-FAMILY / SB 1211 + SHRA MF ── -->
-<div class="law-divider">
-  <span class="law-divider-num">05</span>
-  <div class="law-divider-line"></div>
-</div>
 
 <section class="law-section" id="adu-mf">
   <div class="section-heading">
@@ -648,7 +581,6 @@
   <!-- Video 1 of 2 -->
   <div class="video-block" data-law="adu-mf-1">
     <div class="video-overlay" id="overlay-adu-mf-1">
-      <p class="law-label">State Law</p>
       <h2 class="law-name">SB 1211<br><em style="font-size:0.65em;font-style:normal;color:var(--caption)">ADU Multi-Family</em></h2>
       <div class="law-summary">
         Development can match the number of existing units with up to 8 detached ADUs, and conversion of non-livable space for up to 25% of the existing units to create a new interior ADU.
@@ -666,7 +598,6 @@
   <!-- Video 2 of 2 -->
   <div class="video-block secondary" id="adu-mf-2-block" data-law="adu-mf-2">
     <div class="video-overlay" id="overlay-adu-mf-2">
-      <p class="law-label">State Law — continued</p>
       <h2 class="law-name">SB 1211<br><em style="font-size:0.65em;font-style:normal;color:var(--caption)">ADU Multi-Family</em></h2>
     </div>
     <div class="keep-scrolling" id="ks-adu-mf-2">Keep scrolling</div>
@@ -681,7 +612,6 @@
   <!-- SHRA MF: heading + text first, then image -->
   <div class="law-card">
     <div class="law-card-inner">
-      <p class="law-label">State Law</p>
       <h2 class="law-name-static">Starter Home Revitalization Act<br><em style="font-size:0.65em;font-style:normal;color:var(--caption)">Multi-Family</em></h2>
       <div class="law-summary-static">
         Local agencies must ministerially review subdivisions of up to 10 parcels on qualifying multi-family zoned parcels up to 5 acres.
@@ -700,13 +630,6 @@
     </div>
   </div>
 </section>
-
-
-<!-- ── 06 DENSITY BONUS LAW ── -->
-<div class="law-divider">
-  <span class="law-divider-num">06</span>
-  <div class="law-divider-line"></div>
-</div>
 
 <section class="law-section" id="dbl">
   <div class="section-heading">
@@ -732,7 +655,6 @@
   </div>
   <div class="video-block" data-law="dbl">
     <div class="video-overlay" id="overlay-dbl">
-      <p class="law-label">State Law</p>
       <h2 class="law-name">Density Bonus Law</h2>
       <div class="law-summary">
         Incentivizes the private development of deed-restricted affordable housing by offering:
@@ -755,18 +677,10 @@
   </div>
 </section>
 
-
-<!-- ── 07 ADAPTIVE REUSE (no video) ── -->
-<div class="law-divider">
-  <span class="law-divider-num">07</span>
-  <div class="law-divider-line"></div>
-</div>
-
 <section class="law-section" id="adaptive">
   <!-- heading + text first -->
   <div class="law-card">
     <div class="law-card-inner">
-      <p class="law-label">State Law</p>
       <h2 class="law-name-static">Adaptive Reuse</h2>
       <div class="law-summary-static">
         Local agencies must permit the conversion of existing commercial/industrial buildings to residential or mixed use where qualifying projects meet certain affordability requirements and labor standards.
@@ -793,20 +707,12 @@
   </div>
 </section>
 
-
-<!-- ── 08 SB 35 / SB 423 ── -->
-<div class="law-divider">
-  <span class="law-divider-num">08</span>
-  <div class="law-divider-line"></div>
-</div>
-
 <section class="law-section" id="sb35">
   <div class="section-heading">
     <h2>SB 35</h2>
   </div>
   <div class="video-block" data-law="sb35">
     <div class="video-overlay" id="overlay-sb35">
-      <p class="law-label">State Law</p>
       <h2 class="law-name">SB 35 / SB 423</h2>
       <div class="law-summary">
         Requires ministerial approval of qualifying multifamily and mixed-use affordable housing projects in jurisdictions that have not made sufficient progress on their RHNA goals. Projects must meet criteria including:
@@ -829,7 +735,7 @@
 
 <!-- FOOTER CTA -->
 <div class="footer-cta">
-  <p>Contact <a href="mailto:BAP@SB-DESIGNGROUP.COM">BAP</a> for more information on how you could apply California State Housing Law to your property!</p>
+  <p>Contact BAP for more information on how you could apply California State Housing Law to your property! Reach us at <a href="mailto:bap@sb-designgroup.com">bap@sb-designgroup.com</a></p>
 </div>
 
 <!-- FOOTER -->
