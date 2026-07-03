@@ -94,6 +94,7 @@
   .section-heading {
     padding: 2.5rem 8vw 2rem;
     border-bottom: 1px solid var(--gray);
+    border-top: 3px solid var(--red);
   }
   .section-heading h2 {
     font-family: var(--font-display);
@@ -140,6 +141,7 @@
     padding: 4rem 8vw;
     border-bottom: 1px solid var(--gray);
     background: #111;
+    border-top: 3px solid var(--red);
   }
   .law-card-inner { max-width: 700px; }
   .law-name-static {
@@ -408,7 +410,8 @@
     <li><a href="#adu">ADU Law, Single-Family</a></li>
     <li><a href="#shra-sf">SHRA, Single-Family</a></li>
     <li><a href="#sb4">SB 4</a></li>
-    <li><a href="#adu-mf">ADU Law, Multi-Family</a></li>
+    <li><a href="#adu-mf">ADU Law, Multi-Family (SB 1211)</a></li>
+    <li><a href="#shra-mf">Starter Home Revitalization Act, Multi-Family</a></li>
     <li><a href="#dbl">Density Bonus Law</a></li>
     <li><a href="#adaptive">Adaptive Reuse</a></li>
     <li><a href="#sb35">SB 35</a></li>
@@ -561,7 +564,7 @@
 
 <section class="law-section" id="adu-mf">
   <div class="section-heading">
-    <h2>ADU Law, Multi-Family</h2>
+    <h2>ADU Law, Multi-Family (SB 1211)</h2>
   </div>
   <div class="image-block">
     <div class="image-block-inner">
@@ -610,7 +613,7 @@
   </div>
 
   <!-- SHRA MF: heading + text first, then image -->
-  <div class="law-card">
+  <div class="law-card" id="shra-mf">
     <div class="law-card-inner">
       <h2 class="law-name-static">Starter Home Revitalization Act<br><em style="font-size:0.65em;font-style:normal;color:var(--caption)">Multi-Family</em></h2>
       <div class="law-summary-static">
@@ -807,6 +810,7 @@
           // Subscribe to duration and finish events
           iframe.contentWindow.postMessage(JSON.stringify({ method: 'addEventListener', value: 'finish' }), '*');
           iframe.contentWindow.postMessage(JSON.stringify({ method: 'addEventListener', value: 'durationchange' }), '*');
+          iframe.contentWindow.postMessage(JSON.stringify({ method: 'addEventListener', value: 'timeupdate' }), '*');
         } catch(e) {}
       }, delay);
     });
@@ -830,6 +834,11 @@
 
       // Store duration when we learn it
       if (data.event === 'durationchange' && data.data && data.data.duration) {
+        videoDurations[matchedId] = data.data.duration;
+      }
+
+      // Also track current time as fallback in case durationchange never fires
+      if (data.event === 'timeupdate' && data.data && data.data.duration) {
         videoDurations[matchedId] = data.data.duration;
       }
 
