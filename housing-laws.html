@@ -107,6 +107,12 @@
     color: var(--text);
     line-height: 1.15;
   }
+  .section-heading h2 em {
+    font-size: 0.65em;
+    font-style: normal;
+    color: var(--caption);
+    display: block;
+  }
 
   /* image block */
   .image-block {
@@ -412,13 +418,13 @@
   <ol>
     <li><a href="#sb9">SB 9, Urban Lot Splits</a></li>
     <li><a href="#adu">ADU Law, Single-Family</a></li>
-    <li><a href="#shra-sf">SHRA, Single-Family</a></li>
-    <li><a href="#sb4">SB 4</a></li>
-    <li><a href="#adu-mf">ADU Law, Multi-Family (SB 1211)</a></li>
-    <li><a href="#shra-mf">Starter Home Revitalization Act, Multi-Family</a></li>
+    <li><a href="#shra-sf">SB 1123, Starter Home Revitalization Act, Single-Family</a></li>
+    <li><a href="#sb4">SB 4, Faith Lands Act</a></li>
+    <li><a href="#adu-mf">SB 1211, ADU Law, Multi-Family</a></li>
+    <li><a href="#shra-mf">SB 684, Starter Home Revitalization Act<br><span style="font-size:10px;color:var(--caption);padding-left:1rem;">Multi-Family</span></a></li>
     <li><a href="#dbl">Density Bonus Law</a></li>
     <li><a href="#adaptive">Adaptive Reuse</a></li>
-    <li><a href="#sb35">SB 35</a></li>
+    <li><a href="#sb35">SB 35 / SB 423, Streamlined Multifamily Housing Approval</a></li>
   </ol>
 </nav>
 
@@ -503,7 +509,7 @@
 
 <section class="law-section" id="shra-sf">
   <div class="section-heading">
-    <h2>Starter Home Revitalization Act (SB 1123), Single-Family</h2>
+    <h2>SB 1123, Starter Home Revitalization Act<br><em style="font-size:0.65em;font-style:normal;color:var(--caption)">Single-Family</em></h2>
   </div>
   <div class="image-block">
     <div class="image-block-inner">
@@ -543,11 +549,11 @@
 
 <section class="law-section" id="sb4">
   <div class="section-heading">
-    <h2>SB 4</h2>
+    <h2>SB 4, Faith Lands Act</h2>
   </div>
   <div class="video-block" data-law="sb4">
     <div class="video-overlay" id="overlay-sb4">
-      <h2 class="law-name">SB 4<br><em style="font-size:0.65em;font-style:normal;color:var(--caption)">Faith Lands Act</em></h2>
+      <h2 class="law-name">SB 4, Faith Lands Act</h2>
       <div class="law-summary">
         Requires ministerial approval of residential projects meeting certain infill criteria on land owned by either an independent higher education or religious institution.
         <ul>
@@ -568,7 +574,7 @@
 
 <section class="law-section" id="adu-mf">
   <div class="section-heading">
-    <h2>ADU Law, Multi-Family (SB 1211)</h2>
+    <h2>SB 1211, ADU Law, Multi-Family</h2>
   </div>
   <div class="image-block">
     <div class="image-block-inner">
@@ -619,7 +625,7 @@
   <!-- SHRA MF: heading + text first, then image -->
   <div class="law-card" id="shra-mf">
     <div class="law-card-inner">
-      <h2 class="law-name-static">Starter Home Revitalization Act<br><em style="font-size:0.65em;font-style:normal;color:var(--caption)">Multi-Family</em></h2>
+      <h2 class="law-name-static">SB 684, Starter Home Revitalization Act<br><em style="font-size:0.65em;font-style:normal;color:var(--caption)">Multi-Family</em></h2>
       <div class="law-summary-static">
         Local agencies must ministerially review subdivisions of up to 10 parcels on qualifying multi-family zoned parcels up to 5 acres.
         <ul>
@@ -716,7 +722,7 @@
 
 <section class="law-section" id="sb35">
   <div class="section-heading">
-    <h2>SB 35</h2>
+    <h2>SB 35 / SB 423, Streamlined Multifamily Housing Approval</h2>
   </div>
   <div class="video-block" data-law="sb35">
     <div class="video-overlay" id="overlay-sb35">
@@ -790,7 +796,7 @@
 
   // TOC active section highlight
   function startTocHighlight() {
-    const sections = ['intro','sb9','adu','shra-sf','sb4','adu-mf','dbl','adaptive','sb35'];
+    const sections = ['intro','sb9','adu','shra-sf','sb4','adu-mf','shra-mf','dbl','adaptive','sb35'];
     const tocLinks = document.querySelectorAll('.toc a');
     const sectionEls = sections.map(id => document.getElementById(id)).filter(Boolean);
 
